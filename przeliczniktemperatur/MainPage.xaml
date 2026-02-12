@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="przeliczniktemperatur.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            
+            <Label
+                Text="Przelicznik temperatury"
+                Style="{StaticResource Headline}"
+                BackgroundColor="OrangeRed"/>
+
+            <Label
+                Text="Podaj temperature:"
+                Style="{StaticResource SubHeadline}"/>
+
+            <Entry
+                x:Name="TemperaturaEntry"
+                Placeholder="Wpisz temperaturę w Celsjuszach"
+                Keyboard="Numeric"
+                HorizontalOptions="Fill"/>
+
+            <Label
+                Text="Kierunek konwersji: "
+                Style="{StaticResource SubHeadline}"/>
+            
+            <Picker
+                x:Name="ConversionPicker"
+                Title="Wybierz kierunek konwersji">
+                <Picker.ItemsSource>
+                    <x:Array Type="{x:Type x:String}">
+                        <x:String>Celsjuszb -> Farenheit</x:String>
+                        <x:String>Farenheit -> Celsjusz</x:String>
+                    </x:Array>
+                </Picker.ItemsSource>
+            </Picker>
+                
+                <Button
+                x:Name=""
+                Text="Przelicz" 
+                HorizontalOptions="Center"
+                Clicked="OnCounterClicked"   
+/>
+
+            <Label
+                HorizontalOptions="Center"
+                x:Name="WyswietlanieWynikow"
+                Text="Wynik"
+                />
+
+
+            <Label
+                Text="Kom"
+                HorizontalOptions="Center"
+                x:Name="WyswietlanieKomunikatow"
+                />
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
